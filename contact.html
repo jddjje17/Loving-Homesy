@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>اتصل بنا - Loving Homes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <div class="header-wrapper">
+        <a href="index.html" class="logo">
+          🏠 Loving Homes
+        </a>
+        <nav class="nav-menu">
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">من نحن</a>
+          <a href="services.html">الخدمات</a>
+          <a href="packages.html">الباقات</a>
+          <a href="gallery.html">معرض الصور</a>
+          <a href="testimonials.html">آراء العملاء</a>
+          <a href="faq.html">الأسئلة الشائعة</a>
+          <a href="contact.html">اتصل بنا</a>
+        </nav>
+        <button class="cta-button-header">تواصل معنا</button>
+        <div class="hamburger" role="button" tabindex="0" aria-label="فتح القائمة">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section class="section">
+    <div class="container">
+      <h1>اتصل بنا</h1>
+      <p style="color: #6B6B6B">نحن هنا للإجابة على جميع أسئلتك والمساعدة في أي استفسار لديك</p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem">
+        <!-- CONTACT FORM -->
+        <div>
+          <h2 style="margin-bottom: 1.5rem">أرسل لنا رسالة</h2>
+          
+          <form id="contactForm">
+            <div class="form-success">
+              ✓ شكرًا لك! تم استقبال رسالتك بنجاح. سنرد عليك قريبًا.
+            </div>
+
+            <div class="form-group">
+              <label for="name">الاسم الكامل *</label>
+              <input type="text" id="name" name="name" placeholder="أدخل اسمك" required />
+              <div class="form-error"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">البريد الإلكتروني *</label>
+              <input type="email" id="email" name="email" placeholder="أدخل بريدك الإلكتروني" required />
+              <div class="form-error"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">رقم الهاتف</label>
+              <input type="tel" id="phone" name="phone" placeholder="أدخل رقم هاتفك" />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">الموضوع *</label>
+              <input type="text" id="subject" name="subject" placeholder="مثال: استفسار عن الخدمات" required />
+              <div class="form-error"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">الرسالة *</label>
+              <textarea id="message" name="message" placeholder="أدخل رسالتك هنا..." required></textarea>
+              <div class="form-error"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject-type">نوع الاستفسار</label>
+              <select id="subject-type" name="subject-type">
+                <option value="">اختر نوع الاستفسار</option>
+                <option value="booking">حجز خدمة</option>
+                <option value="question">سؤال عام</option>
+                <option value="complaint">شكوى أو اقتراح</option>
+                <option value="other">أخرى</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-large" style="width: 100%">إرسال الرسالة</button>
+          </form>
+        </div>
+
+        <!-- CONTACT INFO -->
+        <div>
+          <h2 style="margin-bottom: 1.5rem">معلومات التواصل</h2>
+
+          <div class="card" style="margin-bottom: 1.5rem">
+            <h3 style="color: #3F5D73; margin-bottom: 1rem">☎️ الهاتف</h3>
+            <p style="margin: 0.5rem 0"><strong>الهاتف الرئيسي:</strong> +966 12 345 6789</p>
+            <p style="margin: 0.5rem 0"><strong>الفاكس:</strong> +966 12 345 6790</p>
+            <p style="margin: 0; color: #6B6B6B; font-size: 0.875rem">نائتج متاح من السبت إلى الخميس من 8:00 - 20:00</p>
+          </div>
+
+          <div class="card" style="margin-bottom: 1.5rem">
+            <h3 style="color: #3F5D73; margin-bottom: 1rem">📧 البريد الإلكتروني</h3>
+            <p style="margin: 0.5rem 0"><strong>البريد العام:</strong> info@lovinghomes.sa</p>
+            <p style="margin: 0.5rem 0"><strong>استفسارات الخدمات:</strong> services@lovinghomes.sa</p>
+            <p style="margin: 0; color: #6B6B6B; font-size: 0.875rem">سنرد على بريدك في أسرع وقت ممكن</p>
+          </div>
+
+          <div class="card" style="margin-bottom: 1.5rem">
+            <h3 style="color: #3F5D73; margin-bottom: 1rem">📍 العنوان</h3>
+            <p style="margin: 0.5rem 0"><strong>شارع الملك فهد</strong></p>
+            <p style="margin: 0.5rem 0">الرياض 12345</p>
+            <p style="margin: 0; color: #6B6B6B; font-size: 0.875rem">المملكة العربية السعودية</p>
+          </div>
+
+          <div class="card">
+            <h3 style="color: #3F5D73; margin-bottom: 1rem">🕐 ساعات العمل</h3>
+            <p style="margin: 0.5rem 0"><strong>السبت - الخميس:</strong> 8:00 - 20:00</p>
+            <p style="margin: 0.5rem 0"><strong>الجمعة:</strong> 10:00 - 18:00</p>
+            <p style="margin: 0; color: #6B6B6B; font-size: 0.875rem">خدمات الطوارئ متاحة 24/7 طوال السنة</p>
+          </div>
+
+          <div style="margin-top: 2rem">
+            <h3 style="color: #3F5D73; margin-bottom: 1rem">تابعنا على وسائل التواصل</h3>
+            <div class="footer-social">
+              <a href="#" class="social-icon" title="فيسبوك" style="background-color: var(--primary); color: white">f</a>
+              <a href="#" class="social-icon" title="تويتر" style="background-color: var(--primary); color: white">𝕏</a>
+              <a href="#" class="social-icon" title="إنستاجرام" style="background-color: var(--primary); color: white">📷</a>
+              <a href="#" class="social-icon" title="لينكدين" style="background-color: var(--primary); color: white">🔗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-wrapper">
+        <div class="footer-section">
+          <h4>عن Loving Homes</h4>
+          <p>نقدم أفضل خدمات رعاية الحيوانات الأليفة مع فريق متخصص وخبرة طويلة في هذا المجال.</p>
+          <div class="footer-social">
+            <a href="#" class="social-icon" title="فيسبوك">f</a>
+            <a href="#" class="social-icon" title="تويتر">𝕏</a>
+            <a href="#" class="social-icon" title="إنستاجرام">📷</a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>الروابط السريعة</h4>
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">من نحن</a>
+          <a href="services.html">الخدمات</a>
+          <a href="packages.html">الباقات</a>
+          <a href="gallery.html">معرض الصور</a>
+          <a href="contact.html">اتصل بنا</a>
+        </div>
+        <div class="footer-section">
+          <h4>معلومات التواصل</h4>
+          <p>☎️ +966 12 345 6789</p>
+          <p>📧 info@lovinghomes.sa</p>
+          <p>📍 شارع الملك فهد، الرياض، السعودية</p>
+        </div>
+        <div class="footer-section">
+          <h4>ساعات العمل</h4>
+          <p>السبت - الخميس: 8:00 - 20:00</p>
+          <p>الجمعة: 10:00 - 18:00</p>
+          <p>مفتوح طوال السنة</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Loving Homes. جميع الحقوق محفوظة</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

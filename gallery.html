@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>معرض الصور - Loving Homes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <div class="header-wrapper">
+        <a href="index.html" class="logo">
+          🏠 Loving Homes
+        </a>
+        <nav class="nav-menu">
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">من نحن</a>
+          <a href="services.html">الخدمات</a>
+          <a href="packages.html">الباقات</a>
+          <a href="gallery.html">معرض الصور</a>
+          <a href="testimonials.html">آراء العملاء</a>
+          <a href="faq.html">الأسئلة الشائعة</a>
+          <a href="contact.html">اتصل بنا</a>
+        </nav>
+        <button class="cta-button-header">تواصل معنا</button>
+        <div class="hamburger" role="button" tabindex="0" aria-label="فتح القائمة">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section class="section">
+    <div class="container">
+      <h1>معرض الصور</h1>
+      <p style="color: #6B6B6B; margin-bottom: 1rem">اطلع على أحدث صور حيواناتنا الأليفة وأنشطتهم اليومية</p>
+    </div>
+  </section>
+
+  <!-- GALLERY FILTERS -->
+  <section class="section">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 2rem">
+        <div class="tabs" style="justify-content: center; border-bottom: none">
+          <button class="tab-button filter-button active" data-filter="all">الكل</button>
+          <button class="tab-button filter-button" data-filter="facilities">المرافق</button>
+          <button class="tab-button filter-button" data-filter="play">اللعب</button>
+          <button class="tab-button filter-button" data-filter="grooming">الحلاقة</button>
+        </div>
+      </div>
+
+      <!-- GALLERY GRID -->
+      <div class="grid-2" style="gap: 1.5rem" id="galleryGrid">
+        <!-- FACILITIES -->
+        <div class="gallery-item" data-category="facilities" style="opacity: 1; transition: opacity 0.3s ease">
+          <div class="card">
+            <div class="card-image" style="cursor: pointer; height: 300px">
+              <img src="Image/image 17.png" alt="" />
+            </div>
+            <h3 class="card-title"> </h3>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="facilities" style="opacity: 1; transition: opacity 0.3s ease">
+          <div class="card">
+            <div class="card-image" style="cursor: pointer; height: 300px">
+              <img src="Image/image 14.png" alt="" />
+            </div>
+            <h3 class="card-title"> </h3>
+          </div>
+        </div>
+
+        <!-- PLAY AREA -->
+        <div class="gallery-item" data-category="play" style="opacity: 1; transition: opacity 0.3s ease">
+          <div class="card">
+            <div class="card-image" style="cursor: pointer; height: 300px">
+              <img src="Image/image 18.png" alt=" " />
+            </div>
+            <h3 class="card-title"> </h3>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="play" style="opacity: 1; transition: opacity 0.3s ease">
+          <div class="card">
+            <div class="card-image" style="cursor: pointer; height: 300px">
+              <img src="Image/image 16.png" alt=" " />
+            </div>
+            <h3 class="card-title"> </h3>0
+          </div>
+        </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox">
+    <div class="lightbox-content">
+      <img class="lightbox-image" src="" alt="صورة مكبرة" />
+      <button class="lightbox-close" title="إغلاق">✕</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-wrapper">
+        <div class="footer-section">
+          <h4>عن Loving Homes</h4>
+          <p>نقدم أفضل خدمات رعاية الحيوانات الأليفة مع فريق متخصص وخبرة طويلة في هذا المجال.</p>
+          <div class="footer-social">
+            <a href="#" class="social-icon" title="فيسبوك">f</a>
+            <a href="#" class="social-icon" title="تويتر">𝕏</a>
+            <a href="#" class="social-icon" title="إنستاجرام">📷</a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>الروابط السريعة</h4>
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">من نحن</a>
+          <a href="services.html">الخدمات</a>
+          <a href="packages.html">الباقات</a>
+          <a href="gallery.html">معرض الصور</a>
+          <a href="contact.html">اتصل بنا</a>
+        </div>
+        <div class="footer-section">
+          <h4>معلومات التواصل</h4>
+          <p>☎️ +966 12 345 6789</p>
+          <p>📧 info@lovinghomes.sa</p>
+          <p>📍 شارع الملك فهد، الرياض، السعودية</p>
+        </div>
+        <div class="footer-section">
+          <h4>ساعات العمل</h4>
+          <p>السبت - الخميس: 8:00 - 20:00</p>
+          <p>الجمعة: 10:00 - 18:00</p>
+          <p>مفتوح طوال السنة</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Loving Homes. جميع الحقوق محفوظة</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
